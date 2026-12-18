@@ -119,5 +119,11 @@ Obras em destaque no meu acervo:
   <a href="https://linkedin.com/in/SEU_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-4A6FA5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:seuemail@gmail.com"><img src="https://img.shields.io/badge/Email-6B8EBE?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <br><br>
-  <sub>── ✦ ── <i>Fim deste capítulo</i> ── ✦ ──</sub>
+  <sub>── ✦ ── ✦ ──</sub>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="./footer.svg" alt="Obrigada por visitar a minha estante" width="100%" />
 </div>
