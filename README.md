@@ -119,7 +119,7 @@ Obras em destaque no meu acervo:
   <br>
   <a href="http://lattes.cnpq.br/5082663749900766"><img src="https://img.shields.io/badge/Lattes-5D7EA3?style=for-the-badge&logo=bookstack&logoColor=white" alt="Currículo Lattes" /></a>
   <a href="https://www.linkedin.com/in/maria-luiza-martins-nunes-5095b5322"><img src="https://img.shields.io/badge/LinkedIn-4A6FA5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="marialuizamartinsnunes22@gmail.com"><img src="https://img.shields.io/badge/Email-6B8EBE?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:marialuizamartinsnunes22@gmail.com"><img src="https://img.shields.io/badge/Email-6B8EBE?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <br><br>
   <sub>── ✦ ── ✦ ──</sub>
 </div>
