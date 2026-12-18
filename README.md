@@ -117,6 +117,7 @@ Obras em destaque no meu acervo:
     colaborar em um projeto ou recomendar um <b>bom livro</b>, minha caixa de entrada está sempre aberta.
   </p>
   <br>
+  <a href="http://lattes.cnpq.br/SEU_ID_LATTES"><img src="https://img.shields.io/badge/Lattes-5D7EA3?style=for-the-badge&logo=bookstack&logoColor=white" alt="Currículo Lattes" /></a>
   <a href="https://linkedin.com/in/SEU_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-4A6FA5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:seuemail@gmail.com"><img src="https://img.shields.io/badge/Email-6B8EBE?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <br><br>
