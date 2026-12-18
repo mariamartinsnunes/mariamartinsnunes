@@ -1,0 +1,33 @@
+<svg width="1000" height="260" viewBox="0 0 1000 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pastelBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d6e6ff" />
+      <stop offset="50%" stop-color="#a8c5e5" />
+      <stop offset="100%" stop-color="#7fa2c7" />
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1e293b" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <rect width="1000" height="260" rx="20" fill="url(#pastelBlue)" />
+
+  <circle cx="90" cy="60" r="3" fill="#ffffff" opacity="0.6" />
+  <circle cx="140" cy="200" r="2" fill="#ffffff" opacity="0.5" />
+  <circle cx="880" cy="70" r="3.5" fill="#ffffff" opacity="0.6" />
+  <circle cx="920" cy="190" r="2.5" fill="#ffffff" opacity="0.5" />
+  <path d="M 110 120 L 112 126 L 118 128 L 112 130 L 110 136 L 108 130 L 102 128 L 108 126 Z" fill="#ffffff" opacity="0.7" />
+  <path d="M 860 130 L 862 136 L 868 138 L 862 140 L 860 146 L 858 140 L 852 138 L 858 136 Z" fill="#ffffff" opacity="0.7" />
+
+  <rect x="18" y="18" width="964" height="224" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5" />
+
+  <text x="500" y="122" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="44" font-weight="bold" fill="#1e293b" text-anchor="middle" filter="url(#shadow)">
+    Maria Luiza Martins Nunes
+  </text>
+
+  <text x="500" y="168" font-family="system-ui, -apple-system, sans-serif" font-size="18" letter-spacing="2" fill="#2b4257" text-anchor="middle">
+    ADS @ IFSP  •  INTELIGÊNCIA ARTIFICIAL  •  DESENVOLVIMENTO
+  </text>
+
+  <line x1="380" y1="194" x2="620" y2="194" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.5" />
+</svg>
