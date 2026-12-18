@@ -1,0 +1,13 @@
+<svg width="1000" height="100" viewBox="0 0 1000 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pastelBlueFooter" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7fa2c7" />
+      <stop offset="50%" stop-color="#a8c5e5" />
+      <stop offset="100%" stop-color="#d6e6ff" />
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="100" rx="16" fill="url(#pastelBlueFooter)" />
+  <text x="500" y="57" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="16" font-style="italic" fill="#1e293b" text-anchor="middle">
+    ✦  Obrigada por visitar a minha estante  ✦
+  </text>
+</svg>
