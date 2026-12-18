@@ -19,7 +19,7 @@
 <div align="center">
   <img src="https://img.shields.io/badge/IFSP-ADS-b8d8f8?style=for-the-badge&labelColor=2b4257" alt="IFSP ADS" />
   <img src="https://img.shields.io/badge/MAINLab-Inteligência_Artificial-a8c5e5?style=for-the-badge&labelColor=3c5a77" alt="MAINLab" />
-  <img src="https://img.shields.io/badge/Foco-Java_·_Kotlin_·_IA-c9dcf5?style=for-the-badge&labelColor=4a6fa5" alt="Foco em Java, Bando de Dados e IA" />
+  <img src="https://img.shields.io/badge/Foco-Java_·Banco_de_Dados·_IA-c9dcf5?style=for-the-badge&labelColor=4a6fa5" alt="Foco em Java, Bando de Dados e IA" />
   <img src="https://img.shields.io/badge/Base-Araraquara,_SP-d6e6ff?style=for-the-badge&labelColor=5d7ea3" alt="Araraquara, SP" />
 </div>
 
