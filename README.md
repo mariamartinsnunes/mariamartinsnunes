@@ -39,10 +39,9 @@ Gosto de resolver problemas com calma, organização e atenção aos detalhes �
 
 | 🔖 | Ficha de leitura |
 | :--- | :--- |
-| 🔭 **Focando em** | Back-end, mobile e inteligência artificial |
+| 🔭 **Focando em** | Back-end, mobile, inteligência artificial e segurança |
 | 🌱 **Aprendendo** | Agentes de IA, Text-to-SQL e segurança de LLMs |
-| 📚 **Lendo agora** | *(adicione o título do livro aqui)* |
-| 💬 **Pergunte-me sobre** | Java, Kotlin e IA aplicada a dados |
+| 💬 **Ainda descobrindo sobre** | Java, Kotlin, Python e IA aplicada a dados |
 
 <br>
 
@@ -56,10 +55,12 @@ Obras em destaque no meu acervo:
 
 | Obra | Sinopse | Stack |
 | :--- | :--- | :--- |
-| 📊 **[censo-ia](https://github.com/mariamartinsnunes/censo-ia)** | Agente de IA com Text-to-SQL sobre dados do IBGE e INEP, com validação de consultas e defesa contra prompt injection. | `Java` · `Oracle` · `Gemini API` |
-| ☀️ **[sol_kotlin_application](https://github.com/mariamartinsnunes/sol_kotlin_application)** | App educativo infantil com jogos e acompanhamento de relatórios. | `Kotlin` · `Room` · `Coroutines` |
-| 🏁 **[sort-race](https://github.com/mariamartinsnunes/sort-race)** | Comparação visual e de desempenho entre algoritmos de ordenação. | `Algoritmos` · `Performance` |
-| 🍕 **Pizzaria Java** | Aplicação para praticar lógica e orientação a objetos. | `Java` · `POO` |
+| 🌾 **[hackathon_agrotech](https://github.com/mariamartinsnunes/hackathon_agrotech)** | Plataforma PWA de monitoramento e diagnóstico agrícola com IA, sensoriamento remoto (Sentinel-2/NDVI), dados abertos e acessibilidade por voz. | `JavaScript` · `FastAPI` · `TensorFlow` · `PWA` |
+| 📊 **[censo-ia](https://github.com/lauanesantana/censo-ia)** | Agente de IA com Text-to-SQL sobre dados do IBGE e INEP, com validação de consultas e defesa contra prompt injection. | `Java` · `Oracle` · `Gemini API` |
+| ☀️ **[sol_kotlin_application](https://github.com/lauanesantana/sol_kotlin_application)** | App Android educativo infantil com jogos e acompanhamento de relatórios de desempenho. | `Kotlin` · `Room` · `Coroutines` |
+| 🚌 **[clocker-bus](https://github.com/mariamartinsnunes/clocker-bus)** | Sistema web para consulta, acompanhamento em tempo real e gerenciamento de rotas de ônibus universitárias em Araraquara - SP. | `JavaScript` · `Leaflet` · `Socket.io` |
+| 📅 **[sistema_gerenciamento_eventos](https://github.com/mariamartinsnunes/sistema_gerenciamento_eventos)** | Sistema web de gerenciamento de eventos (SG-Eventos) com arquitetura MVC, DAO e controle de acesso por filtros. | `Java` · `JSP/Servlets` · `MySQL` |
+| 🏨 **[sistema-reservas-python](https://github.com/mariamartinsnunes/sistema-reservas-python)** | Sistema CLI de gerenciamento de clientes, apartamentos e reservas com validações, relatórios por período e persistência em JSON/TXT. | `Python` · `JSON` · `CLI` |
 
 <br>
 
@@ -93,8 +94,8 @@ Obras em destaque no meu acervo:
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mariamartinsnunes&show_icons=true&hide_border=true&bg_color=0d1117&title_color=b8d8f8&text_color=c9d1d9&icon_color=93c5fd">
-    <img height="155" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=mariamartinsnunes&show_icons=true&hide_border=true&bg_color=f6faff&title_color=4a6fa5&text_color=2b4257&icon_color=6b8ebe">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mariamartinsnunes&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=b8d8f8&text_color=c9d1d9&icon_color=93c5fd">
+    <img height="155" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=mariamartinsnunes&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=f6faff&title_color=4a6fa5&text_color=2b4257&icon_color=6b8ebe">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mariamartinsnunes&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=b8d8f8&text_color=c9d1d9">
